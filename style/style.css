@@ -353,12 +353,63 @@ h1, h2, h3, h4 {
     gap: 18px;
 }
 
+.industries {
+    background: #111;
+    color: #fff;
+}
+
+.industries .kicker {
+    color: #ffb4ae;
+}
+
+.industries .section-head h2 {
+    color: #fff;
+}
+
+.industries .section-head p {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.industry-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.industry-card {
+    padding: 24px 20px;
+    border-radius: var(--radius);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.industry-card span {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--red);
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+.industry-card h3 {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.industry-card p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.96rem;
+}
+
 .product {
     background: var(--card);
     border: 1px solid var(--line);
     border-radius: var(--radius);
     padding: 26px 22px 24px;
     box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
     transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
@@ -383,6 +434,21 @@ h1, h2, h3, h4 {
     font-size: 1.25rem;
     margin-bottom: 8px;
     color: var(--ink);
+}
+
+.product-quote {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 18px;
+    color: var(--red);
+    font-weight: 800;
+    font-size: 0.92rem;
+}
+
+.product-quote:hover {
+    color: var(--red-dark);
 }
 
 .product p,
@@ -587,6 +653,12 @@ h1, h2, h3, h4 {
     font-size: 1rem;
     margin-bottom: 12px;
     letter-spacing: 0;
+}
+
+.footer-logo h3 {
+    max-width: 320px;
+    font-size: 0.95rem;
+    line-height: 1.45;
 }
 
 .footer-logo p,
@@ -795,6 +867,7 @@ h1, h2, h3, h4 {
 @media (max-width: 1020px) {
     .product-grid,
     .commitment-grid,
+    .industry-grid,
     .footer-container {
         grid-template-columns: 1fr 1fr;
     }
@@ -863,7 +936,8 @@ h1, h2, h3, h4 {
 
 @media (max-width: 640px) {
     .product-grid,
-    .commitment-grid {
+    .commitment-grid,
+    .industry-grid {
         grid-template-columns: 1fr;
     }
 
