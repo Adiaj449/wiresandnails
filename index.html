@@ -3,310 +3,344 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <title>HB Wire, MS Wire & Nails Manufacturer in Jalna, Maharashtra | Shree JMTS Wires</title>
-  
+
   <meta name="description" content="High-quality HB Wire, MS Wire, and MS Wire Nails made in Jalna, Maharashtra. ISO certified for strength and durability. Contact us for a bulk quote!">
-  
-  <link rel="stylesheet" href="/style/style.css"> 
-  
+
+  <link rel="stylesheet" href="style/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
-  
-  <style>
-    /* CSS for the password toggle button */
-    .password-container {
-        position: relative;
-    }
-
-    .toggle-password {
-        position: absolute;
-        right: 15px;
-        top: 50%;
-        transform: translateY(-50%);
-        cursor: pointer;
-        color: #999;
-        font-size: 1.1em;
-        transition: color 0.2s;
-        z-index: 10;
-    }
-    
-    .toggle-password:hover {
-        color: #1a237e; /* Match main brand color on hover */
-    }
-
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
+  <header class="nav" id="siteNav">
+    <a class="nav-brand" href="#hero">
+      <img src="Images/logo_wires.png" alt="Shree JMTS Wires & Nails">
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="nav-panel" id="navPanel">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-phone" href="tel:+918055729900"><i class="fa-solid fa-phone"></i> 8055729900</a>
+      </nav>
+      <button class="nav-login" type="button" id="openLogin">
+        <i class="fa-solid fa-user-lock"></i> Partner Login
+      </button>
+    </div>
+  </header>
+
   <section class="hero" id="hero">
     <video autoplay loop muted playsinline class="video-background">
-      <source src="/Images/Jmts_video.mov" type="video/mp4">
-      Your browser does not support the video tag.
+      <source src="Images/Jmts_video.mov" type="video/mp4">
     </video>
-    
-    <button class="login-trigger-button" onclick="document.getElementById('loginModal').style.display='flex'">
-        <i class="fa-solid fa-user-lock"></i> Partner Login
-    </button>
-    
-    <div class="hero-content">
-      <img 
-          src="/Images/logo_wires.png" 
-          alt="Shree JMTS Wires & Nails Logo" 
-          id="main-logo-override" 
-          class="logo-wires"
-      >
-      
-      <h1>JMTS Shree Wires & Nails </h1> 
-      <p> HB Wire Products Manufacturer in Jalna </p>
-      
-      <p>Manufacturers of High-Quality HB Wire, MS Wire & MS Nails</p>
-      <br>
-      <a href="#products">Explore Products</a>
+    <div class="hero-shade"></div>
+
+    <div class="hero-inner">
+      <img class="hero-logo" src="Images/logo_wires.png" alt="Shree JMTS Wires & Nails">
+      <p class="eyebrow">HB wire manufacturer · Jalna, Maharashtra</p>
+      <h1>Shree JMTS Wires &amp; Nails</h1>
+      <p class="lede">Manufacturers of high-quality HB wire, MS wire, and MS nails for construction and industrial supply.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">Explore products</a>
+        <a class="btn btn-ghost" href="#contact">Request a bulk quote</a>
+      </div>
+      <ul class="hero-points">
+        <li>ISO certified</li>
+        <li>MIDC Jalna plant</li>
+        <li>Bulk supply across Maharashtra</li>
+      </ul>
     </div>
   </section>
 
   <div id="loginModal" class="modal">
     <div class="login-box">
-      <span class="close-btn" onclick="document.getElementById('loginModal').style.display='none'">×</span>
-      
-      <h2 class="login-heading">Partner Login</h2> 
+      <span class="close-btn" id="closeLogin" role="button" aria-label="Close">&times;</span>
+
+      <h2 class="login-heading">Partner Login</h2>
       <p class="subtitle">Secure access for registered dealers.</p>
-      
+
       <form action="/auth/login" method="POST" class="login-form">
-        
         <div class="input-group">
           <label for="username">Username / ID</label>
-          <input 
-            type="text" 
-            id="username" 
-            name="username" 
-            placeholder="Enter your registered ID" 
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Enter your registered ID"
             required
           >
         </div>
-        
+
         <div class="input-group password-container">
           <label for="password">Password</label>
-          <input 
-            type="password" 
-            id="password" 
-            name="password" 
-            placeholder="••••••••" 
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
             required
           >
-          <!-- TOGGLE BUTTON -->
           <i class="fa-solid fa-eye toggle-password" id="togglePassword"></i>
         </div>
-        
+
         <button type="submit" class="login-button">
           <i class="fa-solid fa-arrow-right-to-bracket"></i> Login
         </button>
-        
+
         <a href="#" class="forgot-password">Forgot Password?</a>
       </form>
     </div>
   </div>
-  <section class="products" id="products">
-    <h2>Our Products</h2>
-    <div class="product-grid">
 
-      <div class="product">
+  <section class="section products" id="products">
+    <div class="section-head">
+      <p class="kicker">What we make</p>
+      <h2>Our Products</h2>
+      <p>Wire and fastening products made for strength, gauge control, and a clean finish.</p>
+    </div>
+
+    <div class="wrap product-grid">
+      <article class="product">
         <div class="product-icon"><i class="fa-solid fa-link"></i></div>
         <h3>HB Wire</h3>
-        <p>High-Strength, durable wire perfect for construction and binding applications. Precise gauge control and superior tensile strength.</p>
-      </div>
+        <p>High-strength, durable wire for construction and binding. Precise gauge control and superior tensile strength.</p>
+      </article>
 
-      <div class="product">
+      <article class="product">
         <div class="product-icon"><i class="fa-solid fa-wave-square"></i></div>
-        <h3>MS Wire (Mild Steel)</h3>
-        <p>Versatile Mild Steel Wire with a polished finish, ideal for general fabrication, mesh, and various industrial uses.</p>
-      </div>
+        <h3>MS Wire</h3>
+        <p>Versatile mild steel wire with a polished finish, for fabrication, mesh, and industrial use.</p>
+      </article>
 
-      <div class="product">
+      <article class="product">
         <div class="product-icon"><i class="fa-solid fa-hammer"></i></div>
         <h3>MS Wire Nails</h3>
-        <p><strong>Sharp & Long Diamond Point</strong>, Perfect Head, and High-Gloss Double Polished Finish. The trusted choice for quality fastening.</p>
-      </div>
+        <p><strong>Sharp and long diamond point</strong>, a perfect head, and a high-gloss double polished finish.</p>
+      </article>
 
-      <div class="product">
-        <div class="product-icon"><i class="fa-solid fa-hammer"></i></div>
-        <h3>BOPP tape</h3>
-        <p><strong>Sharp & Long Diamond Point</strong>, Perfect Head, and High-Gloss Double Polished Finish. The trusted choice for quality fastening.</p>
-      </div>
+      <article class="product">
+        <div class="product-icon"><i class="fa-solid fa-tape"></i></div>
+        <h3>BOPP Tape</h3>
+        <p><strong>Sharp and long diamond point</strong>, a perfect head, and a high-gloss double polished finish. The trusted choice for quality fastening.</p>
+      </article>
     </div>
   </section>
 
-  <section class="about" id="about">
-    <h2>Our Core Commitment</h2>
-    <div class="about-content">
-        <div class="about-text">
-            <p>Shree JMTS Wires & Nails is built on a foundation of trust and quality in Jalna, Maharashtra. We don't just manufacture wires and nails; we deliver the promise of **strength, precision, and reliability** for every project across the construction and industrial sectors.</p>
-        </div>
+  <section class="section about" id="about">
+    <div class="section-head">
+      <p class="kicker">Why JMTS</p>
+      <h2>Our core commitment</h2>
+    </div>
 
-        <div class="commitment-grid">
+    <div class="about-text">
+      <p>Shree JMTS Wires &amp; Nails is built on trust and quality in Jalna, Maharashtra. We manufacture wires and nails with <strong>strength, precision, and reliability</strong> for construction and industrial projects.</p>
+    </div>
 
-            <div class="commitment-box">
-                <i class="fa-solid fa-gauge-high"></i>
-                <h3>Unwavering Precision</h3>
-                <p>We ensure exact dimensional accuracy and consistent gauge control in every coil and nail, guaranteeing superior performance on your site.</p>
-            </div>
+    <div class="wrap commitment-grid">
+      <article class="commitment-box">
+        <i class="fa-solid fa-gauge-high"></i>
+        <h3>Unwavering precision</h3>
+        <p>Exact dimensional accuracy and consistent gauge control in every coil and nail.</p>
+      </article>
 
-            <div class="commitment-box">
-                <i class="fa-solid fa-recycle"></i>
-                <h3>Sustainable Sourcing</h3>
-                <p>Committed to responsible manufacturing, we use only high-grade, sustainably sourced raw materials for maximum durability and environmental care.</p>
-            </div>
+      <article class="commitment-box">
+        <i class="fa-solid fa-recycle"></i>
+        <h3>Sustainable sourcing</h3>
+        <p>High-grade raw materials chosen for durability and responsible manufacturing.</p>
+      </article>
 
-            <div class="commitment-box">
-                <i class="fa-solid fa-lock"></i>
-                <h3>Guaranteed Durability</h3>
-                <p>Our products undergo rigorous testing to withstand extreme conditions, ensuring lasting strength and minimal maintenance for our customers.</p>
-            </div>
+      <article class="commitment-box">
+        <i class="fa-solid fa-lock"></i>
+        <h3>Guaranteed durability</h3>
+        <p>Products tested to hold up under demanding site and industrial conditions.</p>
+      </article>
 
-            <div class="commitment-box">
-                <i class="fa-solid fa-award"></i>
-                <h3>Certified Quality</h3>
-                <p>As an ISO-certified manufacturer, we adhere to the highest international quality standards, giving you confidence in your supply chain.</p>
-            </div>
-
-        </div>
+      <article class="commitment-box">
+        <i class="fa-solid fa-award"></i>
+        <h3>Certified quality</h3>
+        <p>ISO-certified manufacturing held to international quality standards.</p>
+      </article>
     </div>
   </section>
 
-  <section class="contact" id="contact">
-    <h2>Connect With Us - Bulk Wire Supplier in Maharashtra</h2>
-    <div class="contact-grid">
+  <section class="section contact" id="contact">
+    <div class="section-head">
+      <p class="kicker">Bulk wire supplier in Maharashtra</p>
+      <h2>Connect with us</h2>
+      <p>Call or message us for a quote, a product query, or a bulk order.</p>
+    </div>
 
-        <div class="contact-info-block">
-            <h3>Our Details</h3>
-            
-            <div class="contact-detail">
-                <i class="fa-solid fa-map-location-dot"></i>
-                <p><strong>Address:</strong> MIDC Industrial Area, Jalna, Maharashtra, India - 431203</p>
-            </div>
+    <div class="wrap contact-grid">
+      <div class="contact-info-block">
+        <h3>Our details</h3>
 
-            <div style="margin-top: 30px;">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15004.991230198086!2d75.87538965!3d19.86617065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bda3b3f2f5f5f5f%3A0x6b8f7d9c6c2b1a8d!2sMIDC%20Jalna!5e0!3m2!1sen!2sin!4v1694936000000!5m2!1sen!2sin" width="100%" height="250" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy"></iframe>
-            </div>
-
+        <div class="contact-detail">
+          <i class="fa-solid fa-phone"></i>
+          <p><strong>Mobile</strong><br><a href="tel:+918055729900">8055729900</a></p>
         </div>
 
-        <div class="contact-form">
-            <h3>Quick Inquiry</h3>
-            <p style="margin-bottom: 25px; color: #777;">Click below to instantly chat with us on **WhatsApp** for a quick quote or product query.</p>
-
-            <a href="https://wa.me/919049068449?text=Hello%20Shree%20JMTS%20Wires,%20I%20am%20interested%20in%20your%20products%20and%20would%20like%20more%20details." target="_blank" class="whatsapp-button">
-                <i class="fa-brands fa-whatsapp"></i> Message Us on WhatsApp
-            </a>
+        <div class="contact-detail">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <p><strong>Address</strong><br>MIDC Industrial Area, Jalna, Maharashtra, India - 431203</p>
         </div>
 
+        <div class="map-frame">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15004.991230198086!2d75.87538965!3d19.86617065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bda3b3f2f5f5f5f%3A0x6b8f7d9c6c2b1a8d!2sMIDC%20Jalna!5e0!3m2!1sen!2sin!4v1694936000000!5m2!1sen!2sin" title="MIDC Jalna map" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Quick inquiry</h3>
+        <p>Chat with us on WhatsApp for a quick quote or a product question. The line is <strong>8055729900</strong>.</p>
+        <a href="https://wa.me/918055729900?text=Hello%20Shree%20JMTS%20Wires,%20I%20am%20interested%20in%20your%20products%20and%20would%20like%20more%20details." target="_blank" rel="noopener" class="whatsapp-button">
+          <i class="fa-brands fa-whatsapp"></i> Message us on WhatsApp
+        </a>
+      </div>
     </div>
   </section>
 
   <footer class="footer">
     <div class="footer-container">
       <div class="footer-logo">
-        <img src="/Images/logo_wires.png" alt="Shree JMTS Wires & Nails Logo">
-        <h3>Shree JMTS Wires & Nails</h3>
+        <img src="Images/logo_wires.png" alt="Shree JMTS Wires & Nails">
+        <h3>Shree JMTS Wires &amp; Nails</h3>
         <p>Quality you can trust. Strength you can rely on.</p>
       </div>
 
       <div class="footer-links">
-        <h4>Quick Links</h4>
+        <h4>Quick links</h4>
         <ul>
           <li><a href="#hero">Home</a></li>
           <li><a href="#products">Products</a></li>
-          <li><a href="#about">About Us</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
 
       <div class="footer-contact">
-        <h4>Contact Us</h4>
+        <h4>Contact us</h4>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:+918055729900">8055729900</a></p>
         <p><i class="fa-solid fa-location-dot"></i> MIDC Industrial Area, Jalna, India 431203</p>
       </div>
 
       <div class="footer-social">
-        <h4>Follow Us</h4>
+        <h4>Follow us</h4>
         <div class="social-icons">
-          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
         </div>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <p>© 2025 Shree JMTS Wires & Nails | All Rights Reserved</p>
+      <p>© 2026 Shree JMTS Wires &amp; Nails. All rights reserved.</p>
     </div>
   </footer>
+
+  <a class="float-wa" href="https://wa.me/918055729900?text=Hello%20Shree%20JMTS%20Wires,%20I%20am%20interested%20in%20your%20products%20and%20would%20like%20more%20details." target="_blank" rel="noopener" aria-label="WhatsApp 8055729900">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
 
   <script>
     const loginForm = document.querySelector('.login-form');
     const loginModal = document.getElementById('loginModal');
-    
-    // Create an error message element and insert it into the form
-    const errorMessageElement = document.createElement('p');
-    errorMessageElement.style.color = 'red';
-    errorMessageElement.style.marginTop = '10px';
-    errorMessageElement.style.textAlign = 'center';
-    errorMessageElement.id = 'login-error-message';
-    // Insert it right before the login button in the form
-    loginForm.insertBefore(errorMessageElement, document.querySelector('.login-button'));
-    
+    const openLogin = document.getElementById('openLogin');
+    const closeLogin = document.getElementById('closeLogin');
+    const navToggle = document.getElementById('navToggle');
+    const navPanel = document.getElementById('navPanel');
 
-    loginForm.addEventListener('submit', async function(e) {
-        e.preventDefault(); // STOP the default browser submission
-        
-        // Clear any previous errors
-        document.getElementById('login-error-message').textContent = '';
-        
-        // Get form data
-        const formData = new URLSearchParams(new FormData(loginForm));
+    function setLoginOpen(isOpen) {
+      loginModal.style.display = isOpen ? 'flex' : 'none';
+    }
 
-        try {
-            const response = await fetch('/auth/login', {
-                method: 'POST',
-                body: formData,
-                headers: {
-                    'Content-Type': 'application/x-www-form-urlencoded'
-                }
-            });
-
-            const data = await response.json();
-
-            if (data.success && data.redirectUrl) {
-                // SUCCESS: Close the modal and redirect the browser manually
-                loginModal.style.display = 'none';
-                window.location.href = data.redirectUrl; 
-            } else {
-                // FAILURE: Display the error message in the modal
-                document.getElementById('login-error-message').textContent = data.message || "Login failed. Check your credentials.";
-            }
-
-        } catch (error) {
-            console.error('Login Fetch Error:', error);
-            document.getElementById('login-error-message').textContent = "An unexpected server error occurred. Try again.";
-        }
+    openLogin.addEventListener('click', function () {
+      setLoginOpen(true);
     });
 
-    // JAVASCRIPT FOR PASSWORD TOGGLE
+    closeLogin.addEventListener('click', function () {
+      setLoginOpen(false);
+    });
+
+    loginModal.addEventListener('click', function (event) {
+      if (event.target === loginModal) setLoginOpen(false);
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') setLoginOpen(false);
+    });
+
+    navToggle.addEventListener('click', function () {
+      const open = navPanel.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      navToggle.innerHTML = open
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    navPanel.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navPanel.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      });
+    });
+
+    const errorMessageElement = document.createElement('p');
+    errorMessageElement.style.color = '#e10600';
+    errorMessageElement.style.marginTop = '10px';
+    errorMessageElement.style.textAlign = 'center';
+    errorMessageElement.style.fontWeight = '700';
+    errorMessageElement.id = 'login-error-message';
+    loginForm.insertBefore(errorMessageElement, document.querySelector('.login-button'));
+
+    loginForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      document.getElementById('login-error-message').textContent = '';
+
+      const formData = new URLSearchParams(new FormData(loginForm));
+
+      try {
+        const response = await fetch('/auth/login', {
+          method: 'POST',
+          body: formData,
+          headers: {
+            'Content-Type': 'application/x-www-form-urlencoded'
+          }
+        });
+
+        const data = await response.json();
+
+        if (data.success && data.redirectUrl) {
+          setLoginOpen(false);
+          window.location.href = data.redirectUrl;
+        } else {
+          document.getElementById('login-error-message').textContent = data.message || 'Login failed. Check your credentials.';
+        }
+      } catch (error) {
+        console.error('Login Fetch Error:', error);
+        document.getElementById('login-error-message').textContent = 'An unexpected server error occurred. Try again.';
+      }
+    });
+
     const togglePassword = document.getElementById('togglePassword');
     const passwordInput = document.getElementById('password');
 
-    togglePassword.addEventListener('click', function (e) {
-        // Toggle the type attribute between 'password' and 'text'
-        const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
-        passwordInput.setAttribute('type', type);
-        
-        // Toggle the icon (eye-slash for hidden, eye for visible)
-        this.classList.toggle('fa-eye-slash');
-        this.classList.toggle('fa-eye');
+    togglePassword.addEventListener('click', function () {
+      const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+      passwordInput.setAttribute('type', type);
+      this.classList.toggle('fa-eye-slash');
+      this.classList.toggle('fa-eye');
     });
-
   </script>
 </body>
 </html>
